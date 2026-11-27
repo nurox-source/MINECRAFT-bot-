@@ -2,12 +2,12 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "NXSL_AST",
+    "username": "NUROX",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "nxsl_gng.aternos.me",
+    "ip": "YOUR_SERVER_IP",
     "port": 45125,
     "version": "1.21.1"
   },
@@ -32,7 +32,7 @@
       "repeat-delay": 500,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
+        "yoo!Itz NUROX.",
         "I like to play Minecraft!"
       ]
     },
@@ -76,17 +76,4 @@
   "beds": {
     "pick-up-day": true,
     "place-night": true
-  },
-  "discord": {
-    "enabled": true,
-    "webhookUrl": "https://discord.com/api/webhooks/1472567640521183243/7DzSIaCSM_9-5DjzrlAuP9Tdj7Y3yAP6BHg3scKzhaRFdVk8ctWBlhOc7I8l5xC6Nqm3",
-    "events": {
-      "connect": true,
-      "disconnect": true,
-      "chat": false
-    }
-  },
-  "chat": {
-    "respond": true
   }
-}
