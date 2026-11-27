@@ -397,7 +397,7 @@ function createBot() {
 
   console.log(`[Bot] [+] Successfully spawned on server!`);
 
-  // 🔐 FORCE LOGIN SYSTEM (Perzaan Edition)
+  // 🔐 FORCE LOGIN SYSTEM
 
       bot.on('messagestr', (msg) => {
   const message = msg.toLowerCase();
